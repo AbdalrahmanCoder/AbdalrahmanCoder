@@ -65,7 +65,5 @@ I'm a Level 4 **Data Science** student at the **Faculty of Computers and Informa
 
 ---
 
-## How to Activate
-
-- Open to collaborations on **Data Science, FinTech, and Machine Learning** projects.
+- Open to collaborations on **Data Science, and Machine Learning** projects.
 - Feel free to explore my repositories or reach out via GitHub: **[@AbdalrahmanCoder](https://github.com/AbdalrahmanCoder)**
